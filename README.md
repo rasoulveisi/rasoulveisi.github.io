@@ -54,7 +54,6 @@ Open to relocation to the Netherlands, the UK and the EU with employer visa spon
 - **Frontend Developer — Zagros System** (Mar 2020 – Feb 2021).
 - **Graduate Research Engineer — Isfahan University of Technology, with Danfoss** (2020 – 2022).
 
-Full CV: [rasoulveisi.github.io/resume.html](https://rasoulveisi.github.io/resume.html)
 
 ---
 
