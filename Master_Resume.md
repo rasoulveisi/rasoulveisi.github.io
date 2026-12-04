@@ -44,7 +44,7 @@ Full-stack engineer with 5+ years of professional experience building web applic
 
 Yerevan, Armenia / Remote | Sep 2022 – Present
 
-*Mid-Level Frontend Developer (Sep 2022 – 2023) → Senior Frontend Developer (2023 – Jul 2024) → Full-Stack Developer (Jul 2024 – Present)*
+*Mid-Level Frontend Developer (Sep 2022 – 2023) → Senior Frontend Developer (2023 – 2026) → Full-Stack Developer (2026 – Present)*
 
 **Stack:** Angular, Signals, Tailwind CSS, Leaflet, PWA, ASP.NET Core, .NET, EF Core, MassTransit/RabbitMQ, Hangfire, OpenAPI, PostgreSQL, Docker, Helm, GitLab CI/CD, Graylog, Sentry, Postman
 

@@ -33,7 +33,7 @@ Full-stack engineer with 5+ years of professional experience building web applic
 ### Full-Stack Developer | Pharmabits
 *Pharmacy logistics, dispensing and healthcare operations platform for pharmacies in the Netherlands*
 Yerevan, Armenia / Remote | Sep 2022 – Present
-*Mid-Level Frontend Developer → Senior Frontend Developer (2023) → Full-Stack Developer (Jul 2024)*
+*Mid-Level Frontend Developer → Senior Frontend Developer (2023) → Full-Stack Developer (2026)*
 
 - Built the Recipe Status .NET service from the first commit, with a PostgreSQL schema and startup migrations, MassTransit/RabbitMQ consumers, Hangfire-scheduled link expiry, health checks and OpenAPI documentation.
 - Designed the Recipe Status overview API contract and built the patient-facing overview in the Angular client page, so frontend and backend could be developed in parallel.

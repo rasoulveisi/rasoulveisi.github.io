@@ -49,7 +49,7 @@ Open to relocation to the Netherlands, the UK and the EU with employer visa spon
 
 ## Experience
 
-- **Full-Stack Developer — Pharmabits** (Sep 2022 – Present). Mid-Level Frontend → Senior Frontend (2023) → Full-Stack (Jul 2024).
+- **Full-Stack Developer — Pharmabits** (Sep 2022 – Present). Mid-Level Frontend → Senior Frontend (2023) → Full-Stack (2026).
 - **Frontend Developer — Ketab.ir / BazarKetab** (Dec 2021 – Sep 2022).
 - **Frontend Developer — Zagros System** (Mar 2020 – Feb 2021).
 - **Graduate Research Engineer — Isfahan University of Technology, with Danfoss** (2020 – 2022).
