@@ -13,7 +13,7 @@ Portfolio: [rasoulveisi.github.io](https://rasoulveisi.github.io) | LinkedIn: [l
 
 ## Professional Summary
 
-Full-stack engineer with 5+ years of professional experience building web applications, including 4 years on pharmacy logistics and dispensing platforms used daily by pharmacists, pharmacy staff and dispatchers. Promoted twice at Pharmabits, from Mid-Level Frontend Developer to Full-Stack Developer. Builds Angular and TypeScript interfaces and C#/ASP.NET Core services on PostgreSQL, and owns features from API contract design through deployment and production monitoring of 5+ live applications.
+Full-stack engineer with 5+ years of professional experience building web applications, including 4 years on pharmacy logistics and dispensing platforms used daily by pharmacists, pharmacy staff and dispatchers. Promoted at Pharmabits from Frontend Developer to Full-Stack Developer in 2026. Builds Angular and TypeScript interfaces and C#/ASP.NET Core services on PostgreSQL, and owns features from API contract design through deployment and production monitoring of 5+ live applications.
 
 ---
 
@@ -33,7 +33,7 @@ Full-stack engineer with 5+ years of professional experience building web applic
 ### Full-Stack Developer | Pharmabits
 *Pharmacy logistics, dispensing and healthcare operations platform for pharmacies in the Netherlands*
 Yerevan, Armenia / Remote | Sep 2022 – Present
-*Mid-Level Frontend Developer → Senior Frontend Developer (2023) → Full-Stack Developer (2026)*
+*Frontend Developer → Full-Stack Developer (2026)*
 
 - Built the Recipe Status .NET service from the first commit, with a PostgreSQL schema and startup migrations, MassTransit/RabbitMQ consumers, Hangfire-scheduled link expiry, health checks and OpenAPI documentation.
 - Designed the Recipe Status overview API contract and built the patient-facing overview in the Angular client page, so frontend and backend could be developed in parallel.

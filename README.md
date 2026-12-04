@@ -1,7 +1,7 @@
 # Rasoul Veisi
 
 <div align="center">
-  <h3>Full-Stack Engineer</h3>
+  <h3>Software Engineer</h3>
   <p><strong>Angular · TypeScript · C#/.NET · PostgreSQL</strong></p>
 
   [![Website](https://img.shields.io/badge/Portfolio-rasoulveisi.github.io-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rasoulveisi.github.io)
@@ -13,7 +13,7 @@
 
 ## About Me
 
-Full-stack engineer with **5+ years** of professional experience, including **4 years** on pharmacy logistics and dispensing platforms used daily by pharmacists, pharmacy staff and dispatchers in the Netherlands. Promoted twice at Pharmabits, from Mid-Level Frontend Developer to Full-Stack Developer.
+Full-stack engineer with **5+ years** of professional experience, including **4 years** on pharmacy logistics and dispensing platforms used daily by pharmacists, pharmacy staff and dispatchers in the Netherlands. Promoted at Pharmabits from Frontend Developer to Full-Stack Developer in 2026.
 
 - **Frontend:** Angular (12–21), Signals, RxJS, Tailwind CSS, PrimeNG, Nx monorepos, PWA.
 - **Backend:** C#, ASP.NET Core, EF Core, MediatR, MassTransit with RabbitMQ, Hangfire, PostgreSQL.
@@ -49,7 +49,7 @@ Open to relocation to the Netherlands, the UK and the EU with employer visa spon
 
 ## Experience
 
-- **Full-Stack Developer — Pharmabits** (Sep 2022 – Present). Mid-Level Frontend → Senior Frontend (2023) → Full-Stack (2026).
+- **Full-Stack Developer — Pharmabits** (Sep 2022 – Present). Frontend → Full-Stack (2026).
 - **Frontend Developer — Ketab.ir / BazarKetab** (Dec 2021 – Sep 2022).
 - **Frontend Developer — Zagros System** (Mar 2020 – Feb 2021).
 - **Graduate Research Engineer — Isfahan University of Technology, with Danfoss** (2020 – 2022).
