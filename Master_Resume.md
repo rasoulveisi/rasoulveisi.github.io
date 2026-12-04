@@ -12,7 +12,7 @@ Portfolio: [rasoulveisi.github.io](https://rasoulveisi.github.io) | LinkedIn: [l
 
 ## Professional Summary
 
-Full-stack engineer with 5+ years of professional experience building web applications, including 4 years on pharmacy logistics and dispensing platforms used daily by pharmacists, pharmacy staff and dispatchers. Promoted twice at Pharmabits, from Mid-Level Frontend Developer to Full-Stack Developer. Builds Angular and TypeScript interfaces and C#/ASP.NET Core services on PostgreSQL, and owns features from API contract design through deployment and production monitoring of 5+ live applications. Planned and delivered a staged Angular 12-to-17 migration of a live application, built a .NET service from the first commit, and moved frontend delivery to a shared GitLab CI/CD pipeline. Reviews code and mentors engineers across the stack.
+Full-stack engineer with 5+ years of professional experience building web applications, including 4 years on pharmacy logistics and dispensing platforms used daily by pharmacists, pharmacy staff and dispatchers. Promoted at Pharmabits from Frontend Developer to Full-Stack Developer in 2026. Builds Angular and TypeScript interfaces and C#/ASP.NET Core services on PostgreSQL, and owns features from API contract design through deployment and production monitoring of 5+ live applications. Planned and delivered a staged Angular 12-to-17 migration of a live application, built a .NET service from the first commit, and moved frontend delivery to a shared GitLab CI/CD pipeline. Reviews code and mentors engineers across the stack.
 
 ---
 
@@ -44,7 +44,7 @@ Full-stack engineer with 5+ years of professional experience building web applic
 
 Yerevan, Armenia / Remote | Sep 2022 – Present
 
-*Mid-Level Frontend Developer (Sep 2022 – 2023) → Senior Frontend Developer (2023 – 2026) → Full-Stack Developer (2026 – Present)*
+*Frontend Developer (Sep 2022 – 2026) → Full-Stack Developer (2026 – Present)*
 
 **Stack:** Angular, Signals, Tailwind CSS, Leaflet, PWA, ASP.NET Core, .NET, EF Core, MassTransit/RabbitMQ, Hangfire, OpenAPI, PostgreSQL, Docker, Helm, GitLab CI/CD, Graylog, Sentry, Postman
 
