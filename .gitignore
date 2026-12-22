@@ -10,3 +10,10 @@ Rasoul Veisi.fdb_latexmk
 skills-lock.json
 missfont.log
 .agents
+
+# Local secrets
+.env
+.env.*
+.dev.vars*
+!.env.example
+!.dev.vars.example
